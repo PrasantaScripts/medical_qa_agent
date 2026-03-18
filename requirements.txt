@@ -1,0 +1,28 @@
+# =============================================================================
+# Medical RAG Agent — Dependencies
+# =============================================================================
+# Install: pip install -r requirements.txt
+# Tip: Use a virtual environment! → python -m venv venv && source venv/bin/activate
+# =============================================================================
+
+# --- Core LangChain packages ---
+langchain>=0.3.0              # Core framework: chains, agents, LCEL
+langchain-core>=0.3.0         # Base abstractions (Runnables, prompts, output parsers)
+langchain-community>=0.3.0    # Community integrations (FAISS, loaders, etc.)
+langchain-groq>=0.2.0         # Groq LLM integration (ChatGroq)
+
+# --- Embeddings ---
+langchain-huggingface>=0.1.0  # HuggingFace embeddings wrapper
+sentence-transformers>=2.2.0  # Underlying model for all-MiniLM-L6-v2
+
+# --- Vector Store ---
+faiss-cpu>=1.7.4              # Facebook AI Similarity Search (CPU version)
+
+# --- Utilities ---
+python-dotenv>=1.0.0          # Load .env file for API keys
+rapidfuzz>=3.0.0              # Fuzzy string matching for symptom search tool
+
+# --- Optional (uncomment if needed) ---
+# langchain-experimental      # SemanticChunker and experimental features
+# pypdf                       # PDF loading support
+# unstructured                # Advanced document parsing
