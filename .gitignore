@@ -8,6 +8,8 @@ __pycache__/
 venv/
 .venv/
 env/
+.env
+.env.example
 
 # Vector store (generated, large binary)
 vectorstore/
